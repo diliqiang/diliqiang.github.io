@@ -36,8 +36,18 @@ cv:
       - name: Robot arm control
         summary: Soft Actor-Critic and behavior cloning with Python, PyTorch, Gymnasium and LeRobot.
     Interests:
-      - name: Power electronics applications
-        keywords: "Electric vehicles (EV), Data centers, Smart grid integration, Renewable energy, Semiconductors"
+      - name: "Power semiconductors"
+        keywords: "SiC and GaN devices, design rules, immersion cooling"
+      - name: "Electric vehicles (EV)"
+        keywords: "Charging technology, powertrain efficiency"
+      - name: "Data centers"
+        keywords: "Solid-state transformers for AI data centers"
+      - name: "Smart grid integration"
+        keywords: "Grid-forming loads, impact of EV charging on power grids"
+      - name: "Renewable energy"
+        keywords: "Energy conversion for a sustainable future"
+      - name: "Power converters"
+        keywords: "High-density converters, high-frequency wireless power transfer"
 
     Certificates:
       - name: "TOCFL Level 2, Listening and Reading (April 2026)"

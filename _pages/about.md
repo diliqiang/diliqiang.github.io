@@ -21,8 +21,11 @@ My current work covers T-type three-level inverters, flyback converters, and rei
 
 ## Interests
 
-- Electric vehicles (EV)
-- Data centers
-- Smart grid integration
-- Renewable energy
-- Semiconductors
+These are the topics I follow through IEEE Power Electronics Society (PELS) talks. See my [certificates](/cv/#certificates).
+
+- **Power semiconductors:** SiC and GaN devices, design rules, immersion cooling
+- **Electric vehicles (EV):** charging technology, powertrain efficiency
+- **Data centers:** solid-state transformers for AI data centers
+- **Smart grid integration:** grid-forming loads, impact of EV charging on power grids
+- **Renewable energy:** energy conversion for a sustainable future
+- **Power converters:** high-density converters, high-frequency wireless power transfer
