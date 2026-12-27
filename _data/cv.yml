@@ -36,5 +36,25 @@ cv:
       - name: Robot arm control
         summary: Soft Actor-Critic and behavior cloning with Python, PyTorch, Gymnasium and LeRobot.
     Certificates:
-      - name: Certificate of Study in Chinese (summer 2026)
-        issuer: Chinese Language Center, National Chung Hsing University
+      - name: "TOCFL Level 2, Listening and Reading (April 2026)"
+        issuer: "Ministry of Education, Taiwan. Listening: Level 2 (CEFR A2). Reading: Level 4 (CEFR B2)."
+      - name: "Certificate of Study in Chinese (summer 2026)"
+        issuer: "Chinese Language Center, National Chung Hsing University"
+      - name: "Solid-State Transformer for AIDC: Research and Industry Status, Insulation Technology and Future Development (26 Nov 2026)"
+        issuer: "IEEE Power Electronics Society (PELS), talk by Chushan Li"
+      - name: "Grid Forming Loads for Modern Power Systems (19 Nov 2026)"
+        issuer: "IEEE Power Electronics Society (PELS), talk by Oriol Gomis-Bellmunt"
+      - name: "Energy Conversion for a Sustainable Future (12 Nov 2026)"
+        issuer: "IEEE Power Electronics Society (PELS), talk by Ayman M. El-Refaie"
+      - name: "From Instability to Design Rules: Lessons from 10 kV SiC Dies and GaN Converters (29 Oct 2026)"
+        issuer: "IEEE Power Electronics Society (PELS), talk by Stig Munk Nielsen"
+      - name: "Systematic Improvement of Powertrain Efficiency in Battery Electric Vehicles (6 Oct 2026)"
+        issuer: "IEEE Power Electronics Society (PELS), talk by Shafigh Nategh"
+      - name: "Recent Advances in High-Frequency Wireless Power Transfer: Driving Circuits and Coupled Resonators (1 Oct 2026)"
+        issuer: "IEEE Power Electronics Society (PELS), talk by Yun Yang"
+      - name: "The Evolution of EV Charging Technology and Its Impact on Power Grids (17 Sep 2026)"
+        issuer: "IEEE Power Electronics Society (PELS), talk by Zian Qin"
+      - name: "Immersion-Cooled SiC Power Converters: Benefits and Design Considerations (10 Sep 2026)"
+        issuer: "IEEE Power Electronics Society (PELS), talk by Yiju Wang and James Camp"
+      - name: "High Density Power Converters: Topologies, Control Techniques, and Packaging (20 Aug 2026)"
+        issuer: "IEEE Power Electronics Society (PELS), talk by Robert Pilawa-Podgurski"
