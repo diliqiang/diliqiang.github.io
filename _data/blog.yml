@@ -1,0 +1,15 @@
+heading: Advanced Power Electronics
+intro: This is where I will share what I learn about power converters, their control and where they are used.
+topics:
+  - name: Power semiconductors
+    details: SiC and GaN devices, design rules and cooling
+  - name: Electric vehicles (EV)
+    details: charging technology and powertrain efficiency
+  - name: Data centers
+    details: solid-state transformers for AI data centers
+  - name: Smart grid integration
+    details: grid-following and grid-forming control
+  - name: Renewable energy
+    details: connecting solar and other sources to the grid
+  - name: Power converters
+    details: flyback converters, three-level inverters and high-density design

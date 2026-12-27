@@ -20,6 +20,7 @@ content:
   view:
     fields:
     - title
+    - topic
     - date
     - published
     primary: title
@@ -48,6 +49,23 @@ content:
     label: Date
     type: date
     required: true
+  - name: topic
+    label: Topic
+    type: select
+    required: true
+    options:
+      values:
+      - Power semiconductors
+      - Electric vehicles (EV)
+      - Data centers
+      - Smart grid integration
+      - Renewable energy
+      - Power converters
+  - name: cover
+    label: Cover picture (optional)
+    type: image
+    options:
+      media: images
   - name: published
     label: Show on the website
     type: boolean
@@ -58,6 +76,32 @@ content:
     type: rich-text
     options:
       media: images
+- name: blog_page
+  label: Blog page text and topics
+  type: file
+  path: _data/blog.yml
+  format: yaml
+  fields:
+  - name: heading
+    label: Heading
+    type: string
+    required: true
+  - name: intro
+    label: Introduction
+    type: text
+  - name: topics
+    label: Topics
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: name
+      label: Topic
+      type: string
+      required: true
+    - name: details
+      label: What it covers
+      type: string
 - name: projects
   label: Projects
   type: collection
