@@ -178,9 +178,6 @@ Lab days and quiet evenings.
     <img src="{{ '/assets/img/memories/lab.jpg' | relative_url }}" alt="A day at the lab" width="1050" height="1400" loading="lazy">
     <figcaption>A day at the lab</figcaption>
   </figure>
-</div>
-
-<div class="memory-row">
   <figure class="wide" style="--ratio: 1.832">
     <img src="{{ '/assets/img/memories/campus-evening.jpg' | relative_url }}" alt="A quiet evening at National Chung Hsing University" width="1400" height="764" loading="lazy">
     <figcaption>A quiet evening at National Chung Hsing University</figcaption>
