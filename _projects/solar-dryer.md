@@ -5,7 +5,7 @@ description: Drying mangoes and other food with solar heat in Haiti
 category: Thermal design
 importance: 4
 goal: Give rural families and small businesses in Haiti a clean way to dry food without burning wood or charcoal.
-work: Bachelor's team project (class of 2015–2020, report completed in 2022) with two classmates at the Faculté des Sciences, Université d'État d'Haïti. We designed an indirect solar dryer with forced convection, and I was responsible for the thermal design.
+work: Bachelor's team project (class of 2015–2020, report completed in 2022) with James Christopher Forestal and Jean-Elie Remy at the Faculté des Sciences, Université d'État d'Haïti, supervised by Jean Robert Altidor, engineer at the Bureau des Mines et de l'Énergie (BME). We designed an indirect solar dryer with forced convection, and I was responsible for the thermal design.
 status: Completed design study
 topics: Renewable energy, thermal design
 figures:
