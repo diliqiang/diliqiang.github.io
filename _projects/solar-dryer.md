@@ -14,7 +14,7 @@ topics: Renewable energy
 
 Preserve marine fishery products using solar heat.
 
-## What I did
+## My work
 
 Bachelor's team project at Université d'État d'Haïti. I was responsible for the thermal design.
 

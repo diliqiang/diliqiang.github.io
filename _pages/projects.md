@@ -29,7 +29,7 @@ display_categories: [Power electronics, Robotics and intelligent control, Therma
   <h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
   <dl>
     <dt>Goal</dt><dd>{{ project.goal }}</dd>
-    <dt>What I did</dt><dd>{{ project.work }}</dd>
+    <dt>My work</dt><dd>{{ project.work }}</dd>
     {% if project.tools %}<dt>Tools</dt><dd>{{ project.tools }}</dd>{% endif %}
     <dt>Status</dt><dd>{{ project.status }}</dd>
   </dl>

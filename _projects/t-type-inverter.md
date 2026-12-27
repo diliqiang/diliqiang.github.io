@@ -15,7 +15,7 @@ topics: Smart grid integration, renewable energy
 
 Study how a three-level inverter can follow an existing grid or form one itself.
 
-## What I did
+## My work
 
 Built a simulation of a T-type three-level inverter with both grid-following and grid-forming control in the dq frame.
 

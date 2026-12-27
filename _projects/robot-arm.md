@@ -5,7 +5,7 @@ description: Reinforcement learning with Soft Actor-Critic
 category: Robotics and intelligent control
 importance: 3
 goal: Teach a robot arm to complete tasks by learning instead of fixed programming.
-work: Working with Soft Actor-Critic (SAC), a reinforcement learning method, and with behavior cloning, which learns from demonstrations.
+work: Training the arm with Soft Actor-Critic (SAC), a reinforcement learning method, and with behavior cloning, which learns from demonstrations.
 tools: Python, PyTorch, Gymnasium, LeRobot
 status: In progress
 topics: Intelligent control
@@ -15,9 +15,9 @@ topics: Intelligent control
 
 Teach a robot arm to complete tasks by learning instead of fixed programming.
 
-## What I did
+## My work
 
-Working with Soft Actor-Critic (SAC), a reinforcement learning method, and with behavior cloning, which learns from demonstrations.
+Training the arm with Soft Actor-Critic (SAC), a reinforcement learning method, and with behavior cloning, which learns from demonstrations.
 
 ## Details
 
