@@ -269,6 +269,9 @@ content:
     - name: label
       label: Title
       type: string
+    - name: email
+      label: Email (public)
+      type: string
     - name: location
       label: Location
       type: string
@@ -344,6 +347,18 @@ content:
         - name: summary
           label: Summary
           type: text
+      - name: Languages
+        label: Languages
+        type: object
+        list:
+          collapsible: true
+        fields:
+        - name: name
+          label: Language
+          type: string
+        - name: summary
+          label: Level
+          type: string
       - name: Interests
         label: Interests
         type: object

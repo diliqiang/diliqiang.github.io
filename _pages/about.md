@@ -15,9 +15,15 @@ latest_posts:
   enabled: false
 ---
 
-I work on power electronics converters and intelligent control in the Power Electronics Conversion and Microgrid Lab at Yuan Ze University.
+I work on power electronics converters and intelligent control in the Power Electronics Conversion and Microgrid Lab at Yuan Ze University. My advisor is Mohammadreza Lak.
 
 My current work covers T-type three-level inverters, flyback converters, and reinforcement learning for robot control. See my [projects](/projects/) and [CV](/cv/).
+
+## What I am looking for
+
+I will graduate in June 2028. After that, I would like to work as an **R&D engineer or process engineer** in power electronics or semiconductors.
+
+I speak French and Haitian Creole (native), English (C1) and Chinese (A2 to B1). To contact me, write to [jeanrodolphe044@gmail.com](mailto:jeanrodolphe044@gmail.com).
 
 ## Interests
 

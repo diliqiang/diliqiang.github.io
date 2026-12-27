@@ -1,8 +1,9 @@
 cv:
   name: Jean Rodolphe Diligent (狄理強)
   label: Master's student in Electrical Engineering
+  email: jeanrodolphe044@gmail.com
   location: Taiwan
-  summary: Focused on power electronics converters and intelligent control.
+  summary: Focused on power electronics converters and intelligent control. Looking for an R&D or process engineering position in power electronics or semiconductors after graduating in June 2028.
   social_networks:
     - network: GitHub
       username: diliqiang
@@ -13,8 +14,11 @@ cv:
       - institution: Yuan Ze University
         location: Taiwan
         area: Electrical Engineering
-        studyType: Master's (in progress)
+        studyType: Master's (September 2026 to June 2028, in progress)
+        start_date: 2026
+        end_date: 2028
         highlights:
+          - "Advisor: Mohammadreza Lak"
           - Member of the Power Electronics Conversion and Microgrid Lab
       - institution: Faculté des Sciences, Université d'État d'Haïti
         location: Haiti
@@ -35,6 +39,15 @@ cv:
         summary: 220 V AC input with a closed-loop regulated 15 V output, simulated in PLECS.
       - name: Robot arm control
         summary: Soft Actor-Critic and behavior cloning with Python, PyTorch, Gymnasium and LeRobot.
+    Languages:
+      - name: French
+        summary: "Native"
+      - name: Haitian Creole
+        summary: "Native"
+      - name: English
+        summary: "C1"
+      - name: Chinese
+        summary: "A2 to B1"
     Interests:
       - name: "Power semiconductors"
         keywords: "SiC and GaN devices, design rules, immersion cooling"
