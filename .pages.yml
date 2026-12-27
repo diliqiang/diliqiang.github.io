@@ -1,0 +1,326 @@
+# Settings for the online editor at https://app.pagescms.org
+media:
+- name: images
+  label: Photos
+  input: assets/img
+  output: /assets/img
+- name: videos
+  label: Videos
+  input: assets/video
+  output: /assets/video
+settings:
+  content:
+    merge: true
+content:
+- name: blog
+  label: Blog articles
+  type: collection
+  path: _posts
+  filename: '{year}-{month}-{day}-{title}.md'
+  view:
+    fields:
+    - title
+    - date
+    - published
+    primary: title
+    sort:
+    - date
+    - title
+    default:
+      sort: date
+      order: desc
+  fields:
+  - name: layout
+    label: Layout
+    type: string
+    hidden: true
+    default: post
+  - name: title
+    label: Title
+    type: string
+    required: true
+    description: Use English letters so the web address is readable.
+  - name: description
+    label: Short summary
+    type: text
+    required: true
+  - name: date
+    label: Date
+    type: date
+    required: true
+  - name: published
+    label: Show on the website
+    type: boolean
+    default: false
+    description: Leave off while you are still writing. The draft file is still visible in your public GitHub repository.
+  - name: body
+    label: Article
+    type: rich-text
+    options:
+      media: images
+- name: projects
+  label: Projects
+  type: collection
+  path: _projects
+  filename: '{title}.md'
+  view:
+    fields:
+    - title
+    - category
+    - status
+    primary: title
+    sort:
+    - importance
+    - title
+    default:
+      sort: importance
+      order: asc
+  fields:
+  - name: layout
+    label: Layout
+    type: string
+    hidden: true
+    default: project
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: One-line description
+    type: string
+    required: true
+  - name: category
+    label: Group
+    type: select
+    required: true
+    options:
+      values:
+      - Power electronics
+      - Robotics and intelligent control
+      - Smart grid and renewable energy
+      - Electric vehicles
+      - Thermal design
+  - name: importance
+    label: Order on the page (1 is first)
+    type: number
+    required: true
+    default: 10
+  - name: goal
+    label: Goal
+    type: text
+    required: true
+  - name: work
+    label: My work
+    type: text
+    required: true
+  - name: tools
+    label: Tools
+    type: string
+  - name: status
+    label: Status
+    type: string
+    required: true
+  - name: topics
+    label: Related interests
+    type: string
+  - name: figures
+    label: Circuit pictures and plots
+    type: object
+    list: true
+    fields:
+    - name: image
+      label: Picture
+      type: image
+      options: &id001
+        media: images
+    - name: caption
+      label: Caption
+      type: string
+  - name: body
+    label: More text (optional)
+    type: rich-text
+    options: *id001
+- name: memories
+  label: Memories
+  type: file
+  path: _data/memories.yml
+  format: yaml
+  fields:
+  - name: sections
+    label: Sections
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: title
+      label: Title
+      type: string
+      required: true
+    - name: menu
+      label: Short name for the menu
+      type: string
+      required: true
+    - name: id
+      label: Address
+      type: string
+      hidden: true
+    - name: intro
+      label: Introduction
+      type: text
+    - name: photos
+      label: Photos
+      type: object
+      list: true
+      fields:
+      - name: image
+        label: Photo
+        type: image
+        required: true
+        options: *id001
+      - name: caption
+        label: Caption
+        type: string
+        required: true
+      - name: ratio
+        label: Shape
+        type: number
+        hidden: true
+    - name: video
+      label: Video (MP4)
+      type: file
+      options:
+        media: videos
+    - name: video_cover
+      label: Video cover picture
+      type: image
+      options: *id001
+    - name: video_caption
+      label: Video caption
+      type: string
+- name: home
+  label: Home page
+  type: file
+  path: _pages/about.md
+  fields:
+  - name: subtitle
+    label: Line under your name
+    type: string
+  - name: body
+    label: Text
+    type: rich-text
+- name: cv
+  label: CV
+  type: file
+  path: _data/cv.yml
+  format: yaml
+  fields:
+  - name: cv
+    label: CV
+    type: object
+    fields:
+    - name: name
+      label: Name
+      type: string
+      required: true
+    - name: label
+      label: Title
+      type: string
+    - name: location
+      label: Location
+      type: string
+    - name: summary
+      label: Summary
+      type: text
+    - name: sections
+      label: Sections
+      type: object
+      fields:
+      - name: Education
+        label: Education
+        type: object
+        list:
+          collapsible: true
+        fields:
+        - name: institution
+          label: School
+          type: string
+        - name: area
+          label: Field
+          type: string
+        - name: studyType
+          label: Degree
+          type: string
+        - name: location
+          label: Location
+          type: string
+        - name: start_date
+          label: Start year
+          type: number
+        - name: end_date
+          label: End year
+          type: number
+        - name: highlights
+          label: Details
+          type: string
+          list: true
+      - name: Experience
+        label: Experience
+        type: object
+        list:
+          collapsible: true
+        fields:
+        - name: company
+          label: Organization
+          type: string
+        - name: position
+          label: Position
+          type: string
+        - name: location
+          label: Location
+          type: string
+        - name: start_date
+          label: Start year
+          type: number
+        - name: end_date
+          label: End year
+          type: number
+        - name: highlights
+          label: Details
+          type: string
+          list: true
+      - name: Projects
+        label: Projects
+        type: object
+        list:
+          collapsible: true
+        fields:
+        - name: name
+          label: Name
+          type: string
+        - name: summary
+          label: Summary
+          type: text
+      - name: Interests
+        label: Interests
+        type: object
+        list:
+          collapsible: true
+        fields:
+        - name: name
+          label: Topic
+          type: string
+        - name: keywords
+          label: Details
+          type: text
+      - name: Certificates
+        label: Certificates
+        type: object
+        list:
+          collapsible: true
+        fields:
+        - name: name
+          label: Certificate and date
+          type: string
+        - name: issuer
+          label: Given by
+          type: text

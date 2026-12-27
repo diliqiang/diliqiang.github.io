@@ -1,0 +1,102 @@
+sections:
+- title: Hiking 長壽山 (Changshou Mountain), Taichung
+  menu: Hiking
+  id: hiking
+  intro: On 23 November I went hiking with some Taiwanese friends. We met on campus and drove two hours to the mountain. My friends were very kind to me, and the beautiful scenery reminded me of home.
+  photos:
+  - image: /assets/img/memories/summit-group.jpg
+    caption: All of us at the top, 1,860 m
+    ratio: 1.333
+  - image: /assets/img/memories/summit-portrait.jpg
+    caption: Me at the summit
+    ratio: 0.75
+- title: Sun Moon Lake (日月潭)
+  menu: Sun Moon Lake
+  id: sun-moon-lake
+  intro: Mountains, blue water and a boat ride.
+  photos:
+  - image: /assets/img/memories/sun-moon-lake.jpg
+    caption: Happy to be here
+    ratio: 0.75
+  - image: /assets/img/memories/lake-boat.jpg
+    caption: On the boat
+    ratio: 0.75
+- title: Kaohsiung (高雄)
+  menu: Kaohsiung
+  id: kaohsiung
+  intro: Good company in the south.
+  photos:
+  - image: /assets/img/memories/dragon-tiger-pagodas.jpg
+    caption: Dragon and Tiger Pagodas, Lotus Pond
+    ratio: 0.803
+  - image: /assets/img/memories/qingshui-temple.jpg
+    caption: With a friend at Qingshui Temple (清水宮)
+    ratio: 0.787
+- title: Dragon boat day
+  menu: Dragon boat
+  id: dragon-boat
+  intro: Paddling with friends on 25 July 2026.
+  photos:
+  - image: /assets/img/memories/dragon-boat-me.jpg
+    caption: Back on land
+    ratio: 0.994
+  video: /assets/video/dragon-boat.mp4
+  video_cover: /assets/img/memories/dragon-boat-poster.jpg
+  video_caption: Dragon boats on the water (video, no sound)
+- title: ICSSI 2026 conference, Taichung
+  menu: Conference
+  id: conference
+  intro: I took part in the International Conference on Service Science and Innovation as a participant, 23–26 June 2026.
+  photos:
+  - image: /assets/img/memories/conference.jpg
+    caption: With our team at the social event
+    ratio: 1.507
+- title: 70 years of Haiti–Taiwan friendship
+  menu: Haiti–Taiwan
+  id: haiti-taiwan
+  intro: At a reception celebrating 70 years of diplomatic relations between Haiti and Taiwan.
+  photos:
+  - image: /assets/img/memories/reception.jpg
+    caption: At the anniversary reception
+    ratio: 1.501
+- title: Learning Chinese (學中文)
+  menu: Learning Chinese
+  id: learning-chinese
+  intro: I studied Chinese at the National Chung Hsing University Chinese Language Center in summer 2026.
+  photos:
+  - image: /assets/img/memories/chinese-class.jpg
+    caption: 我愛台灣! With my Chinese class
+    ratio: 1.333
+  - image: /assets/img/memories/chinese-certificate.jpg
+    caption: Receiving my certificate
+    ratio: 0.873
+- title: Culture with friends
+  menu: Culture
+  id: culture
+  intro: Trying new things and learning about Taiwan together.
+  photos:
+  - image: /assets/img/memories/traditional-outfits.jpg
+    caption: Trying on traditional outfits
+    ratio: 1.333
+  - image: /assets/img/memories/mask-painting.jpg
+    caption: Painting small masks by hand
+    ratio: 1.333
+- title: Christmas in Taiwan
+  menu: Christmas
+  id: christmas
+  intro: 聖誕快樂! Celebrating with friends far from home.
+  photos:
+  - image: /assets/img/memories/christmas-card.jpg
+    caption: Our Christmas card
+    ratio: 1.786
+- title: Everyday life
+  menu: Everyday life
+  id: everyday
+  intro: Lab days and quiet evenings.
+  photos:
+  - image: /assets/img/memories/lab.jpg
+    caption: A day at the lab
+    ratio: 0.75
+  - image: /assets/img/memories/campus-evening.jpg
+    caption: A quiet evening at National Chung Hsing University
+    ratio: 1.832

@@ -97,6 +97,9 @@ jobs:
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
+      - name: Shrink photos and remove hidden data 🖼️
+        run: |
+          find _site/assets/img -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' \) -print0 | xargs -0 -r mogrify -auto-orient -strip -resize '2000x2000>'
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss

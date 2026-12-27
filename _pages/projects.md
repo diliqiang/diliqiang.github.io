@@ -5,7 +5,6 @@ permalink: /projects/
 description: "Projects by Jean Rodolphe Diligent in power electronics, control and robotics."
 nav: true
 nav_order: 1
-display_categories: [Power electronics, Robotics and intelligent control, Thermal design]
 ---
 
 <style>
@@ -21,10 +20,10 @@ display_categories: [Power electronics, Robotics and intelligent control, Therma
   }
 </style>
 
-{% for category in page.display_categories %}
-<h2 class="project-group" id="{{ category | slugify }}">{{ category }}</h2>
-{% assign items = site.projects | where: "category", category | sort: "importance" %}
-{% for project in items %}
+{% assign groups = site.projects | sort: "importance" | group_by: "category" %}
+{% for group in groups %}
+<h2 class="project-group" id="{{ group.name | slugify }}">{{ group.name }}</h2>
+{% for project in group.items %}
 <div class="project-item">
   <h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
   <dl>

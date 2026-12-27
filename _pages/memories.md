@@ -22,164 +22,31 @@ nav_order: 4
 </style>
 
 <nav class="memory-nav" aria-label="Sections">
-  <a href="#hiking">Hiking</a>
-  <a href="#sun-moon-lake">Sun Moon Lake</a>
-  <a href="#kaohsiung">Kaohsiung</a>
-  <a href="#dragon-boat">Dragon boat</a>
-  <a href="#conference">Conference</a>
-  <a href="#haiti-taiwan">Haiti–Taiwan</a>
-  <a href="#learning-chinese">Learning Chinese</a>
-  <a href="#culture">Culture</a>
-  <a href="#christmas">Christmas</a>
-  <a href="#everyday">Everyday life</a>
+{% for s in site.data.memories.sections %}{% assign name = s.menu | default: s.title %}{% assign sid = s.id | default: name | slugify %}
+  <a href="#{{ sid }}">{{ name | escape }}</a>{% endfor %}
 </nav>
 
-## Hiking 長壽山 (Changshou Mountain), Taichung
-{: #hiking .memory-section}
-
-On 23 November I went hiking with some Taiwanese friends. We met on campus and drove two hours to the mountain. My friends were very kind to me, and the beautiful scenery reminded me of home.
-
+{% for s in site.data.memories.sections %}{% assign name = s.menu | default: s.title %}{% assign sid = s.id | default: name | slugify %}{% assign cell = 0 %}
+<h2 id="{{ sid }}" class="memory-section">{{ s.title | escape }}</h2>
+{% if s.intro %}<p>{{ s.intro | escape }}</p>{% endif %}
 <div class="memory-row">
-  <figure class="wide" style="--ratio: 1.333">
-    <img src="{{ '/assets/img/memories/summit-group.jpg' | relative_url }}" alt="All of us at the top, 1,860 m" width="1280" height="960" loading="lazy">
-    <figcaption>All of us at the top, 1,860 m</figcaption>
-  </figure>
-  <figure style="--ratio: 0.750">
-    <img src="{{ '/assets/img/memories/summit-portrait.jpg' | relative_url }}" alt="Me at the summit" width="1050" height="1400" loading="lazy">
-    <figcaption>Me at the summit</figcaption>
-  </figure>
+{% if s.video %}{% assign cell = 1 %}<figure class="wide" style="--ratio: 1.778"><video controls muted playsinline preload="{% if s.video_cover %}none{% else %}metadata{% endif %}" {% if s.video_cover %}poster="{{ s.video_cover | relative_url }}"{% endif %}><source src="{{ s.video | relative_url }}"></video><figcaption>{{ s.video_caption | escape }}</figcaption></figure>{% endif %}
+{% for p in s.photos %}{% if p.image %}{% assign full = cell | modulo: 3 %}{% if cell > 0 and full == 0 %}</div><div class="memory-row">{% endif %}{% assign cell = cell | plus: 1 %}{% assign ratio = p.ratio | default: 1 %}
+<figure {% if ratio > 1 %}class="wide"{% endif %} style="--ratio: {{ ratio }}"><img src="{{ p.image | relative_url }}" alt="{{ p.caption | escape }}" loading="lazy" style="aspect-ratio: auto {{ ratio }}"><figcaption>{{ p.caption | escape }}</figcaption></figure>
+{% endif %}{% endfor %}
 </div>
+{% endfor %}
 
-## Sun Moon Lake (日月潭)
-{: #sun-moon-lake .memory-section}
-
-Mountains, blue water and a boat ride.
-
-<div class="memory-row">
-  <figure style="--ratio: 0.750">
-    <img src="{{ '/assets/img/memories/sun-moon-lake.jpg' | relative_url }}" alt="Happy to be here" width="1050" height="1400" loading="lazy">
-    <figcaption>Happy to be here</figcaption>
-  </figure>
-  <figure style="--ratio: 0.750">
-    <img src="{{ '/assets/img/memories/lake-boat.jpg' | relative_url }}" alt="On the boat" width="1050" height="1400" loading="lazy">
-    <figcaption>On the boat</figcaption>
-  </figure>
-</div>
-
-## Kaohsiung (高雄)
-{: #kaohsiung .memory-section}
-
-Good company in the south.
-
-<div class="memory-row">
-  <figure style="--ratio: 0.803">
-    <img src="{{ '/assets/img/memories/dragon-tiger-pagodas.jpg' | relative_url }}" alt="Dragon and Tiger Pagodas, Lotus Pond" width="1012" height="1260" loading="lazy">
-    <figcaption>Dragon and Tiger Pagodas, Lotus Pond</figcaption>
-  </figure>
-  <figure style="--ratio: 0.787">
-    <img src="{{ '/assets/img/memories/qingshui-temple.jpg' | relative_url }}" alt="With a friend at Qingshui Temple (清水宮)" width="1102" height="1400" loading="lazy">
-    <figcaption>With a friend at Qingshui Temple (清水宮)</figcaption>
-  </figure>
-</div>
-
-## Dragon boat day
-{: #dragon-boat .memory-section}
-
-Paddling with friends on 25 July 2026.
-
-<div class="memory-row">
-  <figure class="wide" style="--ratio: 1.778">
-    <video controls muted playsinline preload="none" width="960" height="540" poster="{{ '/assets/img/memories/dragon-boat-poster.jpg' | relative_url }}" aria-label="Three dragon boats on the water">
-      <source src="{{ '/assets/video/dragon-boat.mp4' | relative_url }}" type="video/mp4">
-    </video>
-    <figcaption>Dragon boats on the water (video, no sound)</figcaption>
-  </figure>
-  <figure style="--ratio: 0.994">
-    <img src="{{ '/assets/img/memories/dragon-boat-me.jpg' | relative_url }}" alt="Back on land" width="845" height="850" loading="lazy">
-    <figcaption>Back on land</figcaption>
-  </figure>
-</div>
-
-## ICSSI 2026 conference, Taichung
-{: #conference .memory-section}
-
-I took part in the International Conference on Service Science and Innovation as a participant, 23–26 June 2026.
-
-<div class="memory-row">
-  <figure class="wide" style="--ratio: 1.507">
-    <img src="{{ '/assets/img/memories/conference.jpg' | relative_url }}" alt="With our team at the social event" width="1100" height="730" loading="lazy">
-    <figcaption>With our team at the social event</figcaption>
-  </figure>
-</div>
-
-## 70 years of Haiti–Taiwan friendship
-{: #haiti-taiwan .memory-section}
-
-At a reception celebrating 70 years of diplomatic relations between Haiti and Taiwan.
-
-<div class="memory-row">
-  <figure class="wide" style="--ratio: 1.501">
-    <img src="{{ '/assets/img/memories/reception.jpg' | relative_url }}" alt="At the anniversary reception" width="1280" height="853" loading="lazy">
-    <figcaption>At the anniversary reception</figcaption>
-  </figure>
-</div>
-
-## Learning Chinese (學中文)
-{: #learning-chinese .memory-section}
-
-I studied Chinese at the National Chung Hsing University Chinese Language Center in summer 2026.
-
-<div class="memory-row">
-  <figure class="wide" style="--ratio: 1.333">
-    <img src="{{ '/assets/img/memories/chinese-class.jpg' | relative_url }}" alt="我愛台灣! With my Chinese class" width="1400" height="1050" loading="lazy">
-    <figcaption>我愛台灣! With my Chinese class</figcaption>
-  </figure>
-  <figure style="--ratio: 0.873">
-    <img src="{{ '/assets/img/memories/chinese-certificate.jpg' | relative_url }}" alt="Receiving my certificate" width="960" height="1100" loading="lazy">
-    <figcaption>Receiving my certificate</figcaption>
-  </figure>
-</div>
-
-## Culture with friends
-{: #culture .memory-section}
-
-Trying new things and learning about Taiwan together.
-
-<div class="memory-row">
-  <figure class="wide" style="--ratio: 1.333">
-    <img src="{{ '/assets/img/memories/traditional-outfits.jpg' | relative_url }}" alt="Trying on traditional outfits" width="1400" height="1050" loading="lazy">
-    <figcaption>Trying on traditional outfits</figcaption>
-  </figure>
-  <figure class="wide" style="--ratio: 1.333">
-    <img src="{{ '/assets/img/memories/mask-painting.jpg' | relative_url }}" alt="Painting small masks by hand" width="1400" height="1050" loading="lazy">
-    <figcaption>Painting small masks by hand</figcaption>
-  </figure>
-</div>
-
-## Christmas in Taiwan
-{: #christmas .memory-section}
-
-聖誕快樂! Celebrating with friends far from home.
-
-<div class="memory-row">
-  <figure class="wide" style="--ratio: 1.786">
-    <img src="{{ '/assets/img/memories/christmas-card.jpg' | relative_url }}" alt="Our Christmas card" width="1170" height="655" loading="lazy">
-    <figcaption>Our Christmas card</figcaption>
-  </figure>
-</div>
-
-## Everyday life
-{: #everyday .memory-section}
-
-Lab days and quiet evenings.
-
-<div class="memory-row">
-  <figure style="--ratio: 0.750">
-    <img src="{{ '/assets/img/memories/lab.jpg' | relative_url }}" alt="A day at the lab" width="1050" height="1400" loading="lazy">
-    <figcaption>A day at the lab</figcaption>
-  </figure>
-  <figure class="wide" style="--ratio: 1.832">
-    <img src="{{ '/assets/img/memories/campus-evening.jpg' | relative_url }}" alt="A quiet evening at National Chung Hsing University" width="1400" height="764" loading="lazy">
-    <figcaption>A quiet evening at National Chung Hsing University</figcaption>
-  </figure>
-</div>
+<script>
+  // Fit each row to the real shape of the photos, including newly added ones.
+  document.querySelectorAll(".memory-row img").forEach(function (img) {
+    function fit() {
+      if (!img.naturalWidth) return;
+      var r = img.naturalWidth / img.naturalHeight;
+      img.parentNode.style.setProperty("--ratio", r.toFixed(3));
+      img.parentNode.classList.toggle("wide", r > 1);
+    }
+    if (img.complete) fit();
+    img.addEventListener("load", fit);
+  });
+</script>

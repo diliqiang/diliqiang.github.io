@@ -1,0 +1,30 @@
+---
+layout: page
+---
+
+<h2>Goal</h2>
+<p>{{ page.goal | escape }}</p>
+
+<h2>My work</h2>
+<p>{{ page.work | escape }}</p>
+
+{% if page.figures %}
+<h2>Figures</h2>
+{% for f in page.figures %}{% if f.image %}
+<figure>
+  <img src="{{ f.image | relative_url }}" alt="{{ f.caption | escape }}" loading="lazy" style="max-width: 100%; height: auto">
+  <figcaption>{{ f.caption | escape }}</figcaption>
+</figure>
+{% endif %}{% endfor %}
+{% endif %}
+
+{{ content }}
+
+<h2>Details</h2>
+<ul>
+  {% if page.tools %}<li><strong>Tools:</strong> {{ page.tools | escape }}</li>{% endif %}
+  {% if page.status %}<li><strong>Status:</strong> {{ page.status | escape }}</li>{% endif %}
+  {% if page.topics %}<li><strong>Related interests:</strong> {{ page.topics | escape }}</li>{% endif %}
+</ul>
+
+<p><a href="{{ '/projects/' | relative_url }}">Back to all projects</a></p>
