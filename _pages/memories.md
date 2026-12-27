@@ -39,32 +39,6 @@ nav_order: 3
 
 On 23 November I went hiking with some Taiwanese friends. We met on campus and drove two hours to the mountain. My friends were very kind to me, and the beautiful scenery reminded me of home.
 
-### On the trail
-
-<div class="memory-row">
-  <figure class="wide" style="--ratio: 1.333">
-    <img src="{{ '/assets/img/memories/trailhead.jpg' | relative_url }}" alt="Checking the map at the trailhead" width="1280" height="960" loading="lazy">
-    <figcaption>Checking the map at the trailhead</figcaption>
-  </figure>
-  <figure style="--ratio: 0.750">
-    <img src="{{ '/assets/img/memories/bamboo-steps.jpg' | relative_url }}" alt="Climbing through the bamboo" width="1050" height="1400" loading="lazy">
-    <figcaption>Climbing through the bamboo</figcaption>
-  </figure>
-  <figure style="--ratio: 0.750">
-    <img src="{{ '/assets/img/memories/forest.jpg' | relative_url }}" alt="The forest near the trail" width="1050" height="1400" loading="lazy">
-    <figcaption>The forest near the trail</figcaption>
-  </figure>
-</div>
-
-<div class="memory-row">
-  <figure class="wide" style="--ratio: 2.112">
-    <img src="{{ '/assets/img/memories/tall-trees.jpg' | relative_url }}" alt="Together under the tall trees" width="1400" height="663" loading="lazy">
-    <figcaption>Together under the tall trees</figcaption>
-  </figure>
-</div>
-
-### At the top
-
 <div class="memory-row">
   <figure class="wide" style="--ratio: 1.333">
     <img src="{{ '/assets/img/memories/summit-group.jpg' | relative_url }}" alt="All of us at the top, 1,860 m" width="1280" height="960" loading="lazy">
@@ -73,27 +47,6 @@ On 23 November I went hiking with some Taiwanese friends. We met on campus and d
   <figure style="--ratio: 0.750">
     <img src="{{ '/assets/img/memories/summit-portrait.jpg' | relative_url }}" alt="Me at the summit" width="1050" height="1400" loading="lazy">
     <figcaption>Me at the summit</figcaption>
-  </figure>
-  <figure style="--ratio: 0.750">
-    <img src="{{ '/assets/img/memories/summit-friends.jpg' | relative_url }}" alt="With friends by the summit sign" width="1050" height="1400" loading="lazy">
-    <figcaption>With friends by the summit sign</figcaption>
-  </figure>
-</div>
-
-### By the water
-
-<div class="memory-row">
-  <figure style="--ratio: 0.750">
-    <img src="{{ '/assets/img/memories/tree-walk.jpg' | relative_url }}" alt="A shaded walk" width="1050" height="1400" loading="lazy">
-    <figcaption>A shaded walk</figcaption>
-  </figure>
-  <figure class="wide" style="--ratio: 1.333">
-    <img src="{{ '/assets/img/memories/lake.jpg' | relative_url }}" alt="Blue sky over the water" width="1400" height="1050" loading="lazy">
-    <figcaption>Blue sky over the water</figcaption>
-  </figure>
-  <figure class="wide" style="--ratio: 1.333">
-    <img src="{{ '/assets/img/memories/water-lilies.jpg' | relative_url }}" alt="Water lilies" width="1400" height="1050" loading="lazy">
-    <figcaption>Water lilies</figcaption>
   </figure>
 </div>
 
@@ -111,27 +64,12 @@ Mountains, blue water and a boat ride.
     <img src="{{ '/assets/img/memories/lake-boat.jpg' | relative_url }}" alt="On the boat" width="1050" height="1400" loading="lazy">
     <figcaption>On the boat</figcaption>
   </figure>
-  <figure style="--ratio: 0.750">
-    <img src="{{ '/assets/img/memories/lake-pier.jpg' | relative_url }}" alt="Looking out from the pier" width="1050" height="1400" loading="lazy">
-    <figcaption>Looking out from the pier</figcaption>
-  </figure>
 </div>
 
 ## Kaohsiung (高雄)
 {: #kaohsiung .memory-section}
 
-Good food and good company in the south.
-
-<div class="memory-row">
-  <figure style="--ratio: 0.906">
-    <img src="{{ '/assets/img/memories/milk-tea.jpg' | relative_url }}" alt="Milk tea in Yancheng" width="630" height="695" loading="lazy">
-    <figcaption>Milk tea in Yancheng</figcaption>
-  </figure>
-  <figure style="--ratio: 0.750">
-    <img src="{{ '/assets/img/memories/seafood.jpg' | relative_url }}" alt="Seafood in Cijin" width="555" height="740" loading="lazy">
-    <figcaption>Seafood in Cijin</figcaption>
-  </figure>
-</div>
+Good company in the south.
 
 <div class="memory-row">
   <figure style="--ratio: 0.803">
@@ -184,10 +122,6 @@ At a reception celebrating 70 years of diplomatic relations between Haiti and Ta
     <img src="{{ '/assets/img/memories/reception.jpg' | relative_url }}" alt="At the anniversary reception" width="1280" height="853" loading="lazy">
     <figcaption>At the anniversary reception</figcaption>
   </figure>
-  <figure class="wide" style="--ratio: 1.501">
-    <img src="{{ '/assets/img/memories/reception-talk.jpg' | relative_url }}" alt="A good conversation" width="1280" height="853" loading="lazy">
-    <figcaption>A good conversation</figcaption>
-  </figure>
 </div>
 
 ## Learning Chinese (學中文)
@@ -203,13 +137,6 @@ I studied Chinese at the National Chung Hsing University Chinese Language Center
   <figure style="--ratio: 0.873">
     <img src="{{ '/assets/img/memories/chinese-certificate.jpg' | relative_url }}" alt="Receiving my certificate" width="960" height="1100" loading="lazy">
     <figcaption>Receiving my certificate</figcaption>
-  </figure>
-</div>
-
-<div class="memory-row">
-  <figure class="wide" style="--ratio: 1.777">
-    <img src="{{ '/assets/img/memories/class-talk.jpg' | relative_url }}" alt="Presenting my 長壽山 hike in class" width="1400" height="788" loading="lazy">
-    <figcaption>Presenting my 長壽山 hike in class</figcaption>
   </figure>
 </div>
 
@@ -239,10 +166,6 @@ Trying new things and learning about Taiwan together.
     <img src="{{ '/assets/img/memories/christmas-card.jpg' | relative_url }}" alt="Our Christmas card" width="1170" height="655" loading="lazy">
     <figcaption>Our Christmas card</figcaption>
   </figure>
-  <figure style="--ratio: 0.752">
-    <img src="{{ '/assets/img/memories/christmas.jpg' | relative_url }}" alt="Christmas party time" width="539" height="717" loading="lazy">
-    <figcaption>Christmas party time</figcaption>
-  </figure>
 </div>
 
 ## Everyday life
@@ -254,10 +177,6 @@ Lab days and quiet evenings.
   <figure style="--ratio: 0.750">
     <img src="{{ '/assets/img/memories/lab.jpg' | relative_url }}" alt="A day at the lab" width="1050" height="1400" loading="lazy">
     <figcaption>A day at the lab</figcaption>
-  </figure>
-  <figure style="--ratio: 0.750">
-    <img src="{{ '/assets/img/memories/city-lights.jpg' | relative_url }}" alt="City lights in the evening" width="1050" height="1400" loading="lazy">
-    <figcaption>City lights in the evening</figcaption>
   </figure>
 </div>
 
