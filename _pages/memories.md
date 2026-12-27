@@ -27,7 +27,10 @@ nav_order: 3
   <a href="#kaohsiung">Kaohsiung</a>
   <a href="#dragon-boat">Dragon boat</a>
   <a href="#conference">Conference</a>
+  <a href="#haiti-taiwan">Haiti–Taiwan</a>
+  <a href="#learning-chinese">Learning Chinese</a>
   <a href="#culture">Culture</a>
+  <a href="#christmas">Christmas</a>
   <a href="#everyday">Everyday life</a>
 </nav>
 
@@ -160,6 +163,45 @@ I took part in the International Conference on Service Science and Innovation as
   </figure>
 </div>
 
+## 70 years of Haiti–Taiwan friendship
+{: #haiti-taiwan .memory-section}
+
+At a reception celebrating 70 years of diplomatic relations between Haiti and Taiwan.
+
+<div class="memory-row">
+  <figure class="wide" style="--ratio: 1.501">
+    <img src="{{ '/assets/img/memories/reception.jpg' | relative_url }}" alt="At the anniversary reception" width="1280" height="853" loading="lazy">
+    <figcaption>At the anniversary reception</figcaption>
+  </figure>
+  <figure class="wide" style="--ratio: 1.501">
+    <img src="{{ '/assets/img/memories/reception-talk.jpg' | relative_url }}" alt="A good conversation" width="1280" height="853" loading="lazy">
+    <figcaption>A good conversation</figcaption>
+  </figure>
+</div>
+
+## Learning Chinese (學中文)
+{: #learning-chinese .memory-section}
+
+I studied Chinese at the National Chung Hsing University Chinese Language Center in summer 2026.
+
+<div class="memory-row">
+  <figure class="wide" style="--ratio: 1.333">
+    <img src="{{ '/assets/img/memories/chinese-class.jpg' | relative_url }}" alt="我愛台灣! With my Chinese class" width="1400" height="1050" loading="lazy">
+    <figcaption>我愛台灣! With my Chinese class</figcaption>
+  </figure>
+  <figure style="--ratio: 0.873">
+    <img src="{{ '/assets/img/memories/chinese-certificate.jpg' | relative_url }}" alt="Receiving my certificate" width="960" height="1100" loading="lazy">
+    <figcaption>Receiving my certificate</figcaption>
+  </figure>
+</div>
+
+<div class="memory-row">
+  <figure class="wide" style="--ratio: 1.777">
+    <img src="{{ '/assets/img/memories/class-talk.jpg' | relative_url }}" alt="Presenting my 長壽山 hike in class" width="1400" height="788" loading="lazy">
+    <figcaption>Presenting my 長壽山 hike in class</figcaption>
+  </figure>
+</div>
+
 ## Culture with friends
 {: #culture .memory-section}
 
@@ -173,6 +215,22 @@ Trying new things and learning about Taiwan together.
   <figure class="wide" style="--ratio: 1.333">
     <img src="{{ '/assets/img/memories/mask-painting.jpg' | relative_url }}" alt="Painting small masks by hand" width="1400" height="1050" loading="lazy">
     <figcaption>Painting small masks by hand</figcaption>
+  </figure>
+</div>
+
+## Christmas in Taiwan
+{: #christmas .memory-section}
+
+聖誕快樂! Celebrating with friends far from home.
+
+<div class="memory-row">
+  <figure class="wide" style="--ratio: 1.786">
+    <img src="{{ '/assets/img/memories/christmas-card.jpg' | relative_url }}" alt="Our Christmas card" width="1170" height="655" loading="lazy">
+    <figcaption>Our Christmas card</figcaption>
+  </figure>
+  <figure style="--ratio: 0.752">
+    <img src="{{ '/assets/img/memories/christmas.jpg' | relative_url }}" alt="Christmas party time" width="539" height="717" loading="lazy">
+    <figcaption>Christmas party time</figcaption>
   </figure>
 </div>
 

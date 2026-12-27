@@ -35,3 +35,6 @@ cv:
         summary: 220 V AC input with a closed-loop regulated 15 V output, simulated in PLECS.
       - name: Robot arm control
         summary: Soft Actor-Critic and behavior cloning with Python, PyTorch, Gymnasium and LeRobot.
+    Certificates:
+      - name: Certificate of Study in Chinese (summer 2026)
+        issuer: Chinese Language Center, National Chung Hsing University
