@@ -35,14 +35,14 @@ The Bureau des Mines et de l'Énergie (BME) encouraged the faculty to look for a
 | Water to remove | about 25 kg |
 | Drying air | 25 °C outside, heated to 50 °C |
 | Air flow needed | 0.034 kg/s, about 114 m³/h |
-| Thermal power, with 20% added for losses | about 2 kW |
-| Solar collector | 3.6 m², facing south, tilted 30° |
+| Thermal power, with 20% added for losses | about 1 kW (corrected from 2 kW in the report) |
+| Solar collector | 3.6 m² (3.4 m² with the corrected calculation), facing south, tilted 30° |
 | Drying time | 24 hours, 8 hours a day over 3 sunny days |
 | Warm water recovered | about 150 L a day |
 | Electrical system | four blowers (39 W in total), 190 W solar panel, 12 V 200 Ah battery |
 | Estimated cost of one unit | about US$1,000 at March 2022 prices |
 
-These are calculated design values, not measurements.
+These are calculated design values, not measurements. I explain the calculation and the corrections in [How I sized a solar dryer for 30 kg of mangoes]({{ '/blog/2026/how-i-sized-a-solar-dryer/' | relative_url }}).
 
 ## What the study covered
 
