@@ -1,8 +1,30 @@
 ---
 layout: page
 title: Robot arm control
-description: Soft Actor-Critic and behavior cloning
+description: Reinforcement learning with Soft Actor-Critic
+category: Robotics and intelligent control
 importance: 3
+goal: Teach a robot arm to complete tasks by learning instead of fixed programming.
+work: Working with Soft Actor-Critic (SAC), a reinforcement learning method, and with behavior cloning, which learns from demonstrations.
+tools: Python, PyTorch, Gymnasium, LeRobot
+status: In progress
+topics: Intelligent control
 ---
 
-Reinforcement learning for a robot arm with Soft Actor-Critic (SAC), alongside behavior cloning. Built with Python, PyTorch, Gymnasium and LeRobot.
+## Goal
+
+Teach a robot arm to complete tasks by learning instead of fixed programming.
+
+## What I did
+
+Working with Soft Actor-Critic (SAC), a reinforcement learning method, and with behavior cloning, which learns from demonstrations.
+
+## Details
+
+| | |
+| --- | --- |
+| **Tools** | Python, PyTorch, Gymnasium, LeRobot |
+| **Status** | In progress |
+| **Related interests** | Intelligent control |
+
+[Back to all projects](/projects/)

@@ -6,6 +6,8 @@ Source for my personal website: <https://diliqiang.github.io>
 | --- | --- |
 | Home page | `_pages/about.md` |
 | Projects | one file per project in `_projects/` |
+| Blog articles | copy `_drafts/article-template.md` to `_posts/YYYY-MM-DD-short-title.md` |
+| Memories | `_pages/memories.md` |
 | CV | `_data/cv.yml` |
 | Social links | `_data/socials.yml` |
 
