@@ -18,3 +18,10 @@ latest_posts:
 I work on power electronics converters and intelligent control in the Power Electronics Conversion and Microgrid Lab at Yuan Ze University.
 
 My current work covers T-type three-level inverters, flyback converters, and reinforcement learning for robot control. See my [projects](/projects/) and [CV](/cv/).
+
+## Interests
+
+- Electric vehicles (EV)
+- Data centers
+- Smart grid integration
+- Renewable energy

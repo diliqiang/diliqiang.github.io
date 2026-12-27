@@ -35,6 +35,10 @@ cv:
         summary: 220 V AC input with a closed-loop regulated 15 V output, simulated in PLECS.
       - name: Robot arm control
         summary: Soft Actor-Critic and behavior cloning with Python, PyTorch, Gymnasium and LeRobot.
+    Interests:
+      - name: Power electronics applications
+        keywords: "Electric vehicles (EV), Data centers, Smart grid integration, Renewable energy"
+
     Certificates:
       - name: "TOCFL Level 2, Listening and Reading (April 2026)"
         issuer: "Ministry of Education, Taiwan. Listening: Level 2 (CEFR A2). Reading: Level 4 (CEFR B2)."
