@@ -301,11 +301,11 @@ content:
           label: Location
           type: string
         - name: start_date
-          label: Start year
-          type: number
+          label: Start (year, or month and year such as Sep 2026)
+          type: string
         - name: end_date
-          label: End year
-          type: number
+          label: End (year, or month and year such as Sep 2026)
+          type: string
         - name: highlights
           label: Details
           type: string
@@ -326,11 +326,11 @@ content:
           label: Location
           type: string
         - name: start_date
-          label: Start year
-          type: number
+          label: Start (year, or month and year such as Sep 2026)
+          type: string
         - name: end_date
-          label: End year
-          type: number
+          label: End (year, or month and year such as Sep 2026)
+          type: string
         - name: highlights
           label: Details
           type: string
@@ -346,6 +346,33 @@ content:
           type: string
         - name: summary
           label: Summary
+          type: text
+      - name: Awards
+        label: Awards
+        type: object
+        list:
+          collapsible: true
+        fields:
+        - name: title
+          label: Award
+          type: string
+        - name: awarder
+          label: Given by
+          type: string
+        - name: summary
+          label: Dates or details
+          type: string
+      - name: Skills
+        label: Skills
+        type: object
+        list:
+          collapsible: true
+        fields:
+        - name: name
+          label: Group
+          type: string
+        - name: keywords
+          label: Skills
           type: text
       - name: Languages
         label: Languages

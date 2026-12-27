@@ -100,6 +100,12 @@ jobs:
       - name: Shrink photos and remove hidden data 🖼️
         run: |
           find _site/assets/img -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' \) -print0 | xargs -0 -r mogrify -auto-orient -strip -resize '2000x2000>'
+      - name: Make the CV PDF 📄
+        continue-on-error: true # the PDF saved in assets/pdf is used if this fails
+        run: |
+          sudo apt-get install -y fonts-noto-cjk
+          google-chrome --headless --no-sandbox --disable-gpu --no-pdf-header-footer --print-to-pdf=/tmp/cv.pdf "file://$PWD/_site/cv/print/index.html"
+          test "$(head -c 4 /tmp/cv.pdf)" = "%PDF" && cp /tmp/cv.pdf _site/assets/pdf/Jean-Rodolphe-Diligent-CV.pdf
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss

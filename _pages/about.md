@@ -17,7 +17,9 @@ latest_posts:
 
 I work on power electronics converters and intelligent control in the Power Electronics Conversion and Microgrid Lab at Yuan Ze University. My advisor is Mohammadreza Lak.
 
-My current work covers T-type three-level inverters, flyback converters, and reinforcement learning for robot control. See my [projects](/projects/) and [CV](/cv/).
+My current work covers T-type three-level inverters, flyback converters, and reinforcement learning for robot control. See my [projects](/projects/) and [CV](/cv/), or [download my CV as a PDF](/assets/pdf/Jean-Rodolphe-Diligent-CV.pdf).
+
+Before my master's, I worked in Haiti as an engineer. I designed and installed solar PV systems, carried out electrical installations, and managed the installation of a central air-conditioning system. My studies in Taiwan are supported by the MOFA Taiwan Scholarship (2025 to 2028).
 
 ## What I am looking for
 

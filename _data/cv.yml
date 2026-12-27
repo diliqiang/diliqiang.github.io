@@ -3,7 +3,7 @@ cv:
   label: Master's student in Electrical Engineering
   email: jeanrodolphe044@gmail.com
   location: Taiwan
-  summary: Focused on power electronics converters and intelligent control. Looking for an R&D engineer position in power electronics (power converters or power semiconductor devices) after graduating in June 2028.
+  summary: Master's student focused on power electronics converters and intelligent control, with work experience in solar PV, electrical installation and project engineering. Looking for an R&D engineer position in power electronics (power converters or power semiconductor devices) after graduating in June 2028.
   social_networks:
     - network: GitHub
       username: diliqiang
@@ -12,33 +12,99 @@ cv:
   sections:
     Education:
       - institution: Yuan Ze University
-        location: Taiwan
+        location: Taoyuan, Taiwan
         area: Electrical Engineering
-        studyType: Master's (September 2026 to June 2028, in progress)
-        start_date: 2026
-        end_date: 2028
+        studyType: Master's (in progress)
+        start_date: Sep 2026
+        end_date: Jun 2028
         highlights:
-          - "Advisor: Mohammadreza Lak"
-          - Member of the Power Electronics Conversion and Microgrid Lab
+          - "Research focus: three-level T-type inverters (neutral-point voltage balance and ripple, leakage current reduction)"
+          - "Member of the Power Electronics Conversion and Microgrid Lab. Advisor: Mohammadreza Lak"
+      - institution: National Chung Hsing University
+        location: Taichung, Taiwan
+        area: Mandarin Chinese
+        studyType: Chinese Language Program
+        start_date: 2025
+        end_date: 2026
       - institution: Faculté des Sciences, Université d'État d'Haïti
-        location: Haiti
+        location: Port-au-Prince, Haiti
         area: Electromechanics
         studyType: Bachelor's
         start_date: 2015
         end_date: 2020
         highlights:
           - "Final project (team): forced-convection solar dryer for food preservation, sized for 30 kg of mangoes; responsible for the thermal design"
+    Awards:
+      - title: MOFA Taiwan Scholarship
+        awarder: Ministry of Foreign Affairs, Taiwan
+        summary: "September 2025 to June 2028"
     Experience:
       - company: Yuan Ze University
-        position: Teaching Assistant, Science and Technology English Writing
-        location: Taiwan
+        position: Teaching Assistant
+        location: Taoyuan, Taiwan
+        start_date: Sep 2026
+        end_date: Present
+        highlights:
+          - "Advanced Analysis of Power Electronics: support students in converter analysis, switching techniques and power conversion systems"
+          - "Science and Technology English Writing: support about 50 students in scientific writing and research presentation; grade assignments and exams"
+      - company: ETE Engineering & Construction SA / VINCI Construction Grands Projets
+        position: Project Engineer
+        location: Haiti
+        start_date: Jul 2024
+        end_date: Dec 2024
+        highlights:
+          - "Planned and managed the installation of a central VRF air-conditioning system: scheduling, procurement and coordination"
+          - "Supervised site work for safety, building code and quality requirements"
+          - "Led testing and commissioning, trained the operations staff and wrote the operation and maintenance documents"
+      - company: American University of the Caribbean
+        position: Part-time Lecturer
+        location: Haiti
+        start_date: Mar 2024
+        end_date: Dec 2024
+        highlights:
+          - "Taught Introduction to Linear Algebra and Computer Programming (Python), and Introduction to Database Systems"
+          - "Supervised a student project combining Python and SQL"
+      - company: Business Technology Institute
+        position: Part-time Lecturer
+        location: Haiti
+        start_date: Oct 2023
+        end_date: Apr 2024
+        highlights:
+          - "Taught Introduction to Operations Research: optimization, modeling and decision methods, with logistics case studies"
+      - company: Solengy SA
+        position: Senior Solar Technician
+        location: Haiti
+        start_date: Jan 2023
+        end_date: Aug 2023
+        highlights:
+          - "Designed and installed solar PV systems sized to each client's energy needs, including site assessments"
+          - "Managed projects against quality, safety and deadline targets"
+      - company: Electromechanical Company (ELMECO)
+        position: Junior Engineer
+        location: Haiti
+        start_date: Jan 2021
+        end_date: Aug 2021
+        highlights:
+          - "Prepared and carried out industrial and residential electrical installations, PV systems and medium-voltage line construction to EDH standards"
+          - "Assessed client energy needs, supervised site teams and wrote project reports"
     Projects:
       - name: T-type three-level inverter
         summary: Grid-following and grid-forming control in the dq frame, simulated in PLECS.
       - name: AC-DC flyback converter
-        summary: 220 V AC input with a closed-loop regulated 15 V output, simulated in PLECS.
+        summary: 220 V AC input, 15 V output, about 90 W. PI and feed-forward control holds 15 V within ±0.045 V while the DC bus moves between about 299 V and 321 V (PLECS simulation).
       - name: Robot arm control
         summary: Soft Actor-Critic and behavior cloning with Python, PyTorch, Gymnasium and LeRobot.
+      - name: Convective solar dryer
+        summary: Bachelor's team project; thermal design of a dryer for 30 kg of mangoes.
+    Skills:
+      - name: "Power electronics"
+        keywords: "converter design and analysis, PWM strategies, closed-loop control (PI/PID), multilevel T-type inverters, isolated converters"
+      - name: "Software"
+        keywords: "MATLAB/Simulink, PLECS, KiCad (PCB design), Python"
+      - name: "AI and control"
+        keywords: "deep reinforcement learning (SAC), behavior cloning, PyTorch, Gymnasium"
+      - name: "Engineering practice"
+        keywords: "solar PV system design, electrical installation, HVAC commissioning, technical documentation"
     Languages:
       - name: French
         summary: "Native"
