@@ -7,11 +7,11 @@ first_name: Jean Rodolphe
 middle_name:
 last_name: Diligent (狄理強)
 contact_note:
-description: Jean Rodolphe Diligent, power electronics and intelligent control
+description: "Jean Rodolphe Diligent (狄理強) is a master's student in Electrical Engineering at Yuan Ze University, Taiwan, working on power electronics, EV, smart grids and intelligent control."
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: power electronics, inverter, flyback converter, intelligent control, reinforcement learning
+keywords: Jean Rodolphe Diligent, 狄理強, Yuan Ze University, power electronics, inverter, flyback converter, power semiconductors, electric vehicles, smart grid, intelligent control, reinforcement learning
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚡ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
@@ -107,9 +107,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://diliqiang.github.io/assets/img/prof_pic.jpg # The site-wide preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification

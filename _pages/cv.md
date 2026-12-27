@@ -5,7 +5,7 @@ title: CV
 nav: true
 nav_order: 2
 cv_format: rendercv # options: rendercv, jsonresume
-description: Education, experience and projects.
+description: "CV of Jean Rodolphe Diligent (狄理強): education, experience, projects and certificates."
 toc:
   sidebar: left
 ---

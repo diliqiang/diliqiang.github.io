@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Power electronics, control and robotics.
+description: "Projects by Jean Rodolphe Diligent in power electronics, control and robotics."
 nav: true
 nav_order: 1
 horizontal: false
