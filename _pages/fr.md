@@ -38,7 +38,7 @@ Pour me contacter : [jeanrodolphe044@gmail.com](mailto:jeanrodolphe044@gmail.com
 ## Formation
 
 - **Master en génie électrique**, Université Yuan Ze, Taïwan (septembre 2026 à juin 2028, en cours)
-- **Programme de langue chinoise**, National Chung Hsing University, Taïwan (2025 à 2026)
+- **Programme de langue chinoise**, National Chung Hsing University, Taïwan (septembre 2025 à juillet 2026)
 - **Licence en génie électromécanique**, Faculté des Sciences, Université d'État d'Haïti (2015 à 2020)
 
 **Bourse :** MOFA Taiwan Scholarship, ministère des Affaires étrangères de Taïwan (septembre 2025 à juin 2028)
