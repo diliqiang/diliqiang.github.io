@@ -36,7 +36,7 @@
   .blog-meta { font-size: 0.9rem; opacity: 0.8; }
   .blog-topics { margin-top: 2.5rem; }
   @media (max-width: 576px) { .blog-item { flex-direction: column-reverse; } .blog-item img { width: 100%; height: 180px; } }
-</style> <h2>Advanced Power Electronics</h2> <p>This is where I will share what I learn about power converters, their control and where they are used.</p> <p>The first article is coming soon.</p> <div class="blog-topics"> <h3>Topics I plan to write about</h3> <ul> <li> <strong>Power semiconductors:</strong> SiC and GaN devices, design rules and cooling</li> <li> <strong>Electric vehicles (EV):</strong> charging technology and powertrain efficiency</li> <li> <strong>Data centers:</strong> solid-state transformers for AI data centers</li> <li> <strong>Smart grid integration:</strong> grid-following and grid-forming control</li> <li> <strong>Renewable energy:</strong> connecting solar and other sources to the grid</li> <li> <strong>Power converters:</strong> flyback converters, three-level inverters and high-density design</li> </ul> </div> <p>Follow new articles with the <a href="/feed.xml">RSS feed</a>.</p> <script>
+</style> <h2>Advanced Power Electronics</h2> <p>This is where I will share what I learn about power converters, their control and where they are used.</p> <div class="blog-tools" id="blog-tools" hidden=""> <input type="search" id="blog-search" placeholder="Search articles" aria-label="Search articles"> <button type="button" class="blog-filter" data-topic="" aria-pressed="true">All (1)</button> <button type="button" class="blog-filter" data-topic="Renewable energy" aria-pressed="false">Renewable energy (1)</button> </div> <div id="blog-list"> <article class="blog-item" data-topic="Renewable energy"> <div> <h3><a href="/blog/2026/how-i-sized-a-solar-dryer/">How I sized a solar dryer for 30 kg of mangoes</a></h3> <p class="blog-meta">27 December 2026 · 5 min read · Renewable energy</p> <p>How much water, air, heat and sunlight it takes to dry 30 kg of mangoes, and two mistakes I found when I checked our design again.</p> </div> </article> </div> <p id="blog-empty" role="status" hidden="">No articles match. Try another word or topic.</p> <div class="blog-topics"> <h3>Topics</h3> <ul> <li> <strong>Power semiconductors:</strong> SiC and GaN devices, design rules and cooling</li> <li> <strong>Electric vehicles (EV):</strong> charging technology and powertrain efficiency</li> <li> <strong>Data centers:</strong> solid-state transformers for AI data centers</li> <li> <strong>Smart grid integration:</strong> grid-following and grid-forming control</li> <li> <strong>Renewable energy:</strong> connecting solar and other sources to the grid</li> <li> <strong>Power converters:</strong> flyback converters, three-level inverters and high-density design</li> </ul> </div> <p>Follow new articles with the <a href="/feed.xml">RSS feed</a>.</p> <script>
   (function () {
     var tools = document.getElementById("blog-tools");
     if (!tools) return;
@@ -107,7 +107,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/memories/";
           },
-        },{id: "projects-ac-dc-flyback-converter",
+        },{id: "post-how-i-sized-a-solar-dryer-for-30-kg-of-mangoes",
+        
+          title: "How I sized a solar dryer for 30 kg of mangoes",
+        
+        description: "How much water, air, heat and sunlight it takes to dry 30 kg of mangoes, and two mistakes I found when I checked our design again.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/how-i-sized-a-solar-dryer/";
+          
+        },
+      },{id: "projects-ac-dc-flyback-converter",
           title: 'AC-DC flyback converter',
           description: "220 V AC input to a regulated 15 V DC output",
           section: "Projects",handler: () => {
