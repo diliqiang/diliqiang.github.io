@@ -17,7 +17,10 @@ In remote parts of Haiti, food is often dried on the ground, on mats or on roofs
 
 Our dryer keeps the food in a closed cabinet. The sun heats air in a flat collector, and small fans push that air over 10 trays of sliced mango. The [project page]({{ '/projects/solar-dryer/' | relative_url }}) describes the whole system.
 
-<img src="{{ '/assets/img/projects/solar-dryer-system.svg' | relative_url }}" alt="Outside air is heated in a tilted solar collector, rises through a cabinet with ten trays, then warms water in a tank. A solar panel and battery run the blowers." style="width: 100%; height: auto; margin-bottom: 1rem;">
+<figure>
+  <img src="{{ '/assets/img/projects/solar-dryer-figure-23.png' | relative_url }}" alt="Figure 23 of our report (original, in French): section view of the whole system, with the solar collector on the left and the drying cabinet on the right." style="max-width: 100%; height: auto">
+  <figcaption>Figure 23 of our report (original, in French): section view of the whole system, with the solar collector on the left and the drying cabinet on the right.</figcaption>
+</figure>
 
 We started from these values:
 
@@ -53,6 +56,11 @@ Air = 25,000 g / 8.5 g per kg = **2,941 kg of air**
 Over 24 hours of drying, this is 0.034 kg/s, or about 114 m³/h at 50 °C.
 
 ## Step 3: How much heat is needed?
+
+<figure>
+  <img src="{{ '/assets/img/projects/solar-dryer-figure-24.png' | relative_url }}" alt="Figure 24 of our report (original, in French): the energy balance around the drying cabinet, with the product (P), the air (A) and the heat losses (Qp)." style="max-width: 100%; height: auto">
+  <figcaption>Figure 24 of our report (original, in French): the energy balance around the drying cabinet, with the product (P), the air (A) and the heat losses (Qp).</figcaption>
+</figure>
 
 The collector must heat this air from 25 °C to 50 °C. On the chart, the energy in the air (its enthalpy) rises from 55.5 to 81.5 kJ per kg.
 

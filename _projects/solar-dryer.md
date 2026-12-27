@@ -9,8 +9,10 @@ work: Bachelor's team project (class of 2015–2020, report completed in 2022) w
 status: Completed design study
 topics: Renewable energy, thermal design
 figures:
-- image: /assets/img/projects/solar-dryer-system.svg
-  caption: How the dryer works. Redrawn in English from our report; not to scale.
+- image: /assets/img/projects/solar-dryer-figure-23.png
+  caption: 'Figure 23 of our report (original, in French): section view of the whole system, with the solar collector on the left and the drying cabinet on the right.'
+- image: /assets/img/projects/solar-dryer-figure-24.png
+  caption: 'Figure 24 of our report (original, in French): the energy balance around the drying cabinet, with the product (P), the air (A) and the heat losses (Qp).'
 ---
 
 ## Why it matters
