@@ -3,6 +3,10 @@ layout: about
 title: about
 permalink: /
 subtitle: Master's student in Electrical Engineering, Yuan Ze University, Taiwan
+profile:
+  align: right
+  image: prof_pic.jpg
+  image_circular: true
 selected_papers: false
 social: true
 announcements:
