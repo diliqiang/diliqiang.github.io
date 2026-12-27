@@ -133,6 +133,17 @@ Good food and good company in the south.
   </figure>
 </div>
 
+<div class="memory-row">
+  <figure style="--ratio: 0.803">
+    <img src="{{ '/assets/img/memories/dragon-tiger-pagodas.jpg' | relative_url }}" alt="Dragon and Tiger Pagodas, Lotus Pond" width="1012" height="1260" loading="lazy">
+    <figcaption>Dragon and Tiger Pagodas, Lotus Pond</figcaption>
+  </figure>
+  <figure style="--ratio: 0.787">
+    <img src="{{ '/assets/img/memories/qingshui-temple.jpg' | relative_url }}" alt="With a friend at Qingshui Temple (清水宮)" width="1102" height="1400" loading="lazy">
+    <figcaption>With a friend at Qingshui Temple (清水宮)</figcaption>
+  </figure>
+</div>
+
 ## Dragon boat day
 {: #dragon-boat .memory-section}
 
@@ -247,5 +258,12 @@ Lab days and quiet evenings.
   <figure style="--ratio: 0.750">
     <img src="{{ '/assets/img/memories/city-lights.jpg' | relative_url }}" alt="City lights in the evening" width="1050" height="1400" loading="lazy">
     <figcaption>City lights in the evening</figcaption>
+  </figure>
+</div>
+
+<div class="memory-row">
+  <figure class="wide" style="--ratio: 1.832">
+    <img src="{{ '/assets/img/memories/campus-evening.jpg' | relative_url }}" alt="A quiet evening at National Chung Hsing University" width="1400" height="764" loading="lazy">
+    <figcaption>A quiet evening at National Chung Hsing University</figcaption>
   </figure>
 </div>
