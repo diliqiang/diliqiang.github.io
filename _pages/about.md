@@ -21,7 +21,7 @@ My current work covers T-type three-level inverters, flyback converters, and rei
 
 ## What I am looking for
 
-I will graduate in June 2028. After that, I would like to work as an **R&D engineer or process engineer** in power electronics or semiconductors.
+I will graduate in June 2028. After that, I would like to work as an **R&D engineer** in power electronics, designing power converters or power semiconductor devices.
 
 I speak French and Haitian Creole (native), English (C1) and Chinese (A2 to B1). To contact me, write to [jeanrodolphe044@gmail.com](mailto:jeanrodolphe044@gmail.com).
 
