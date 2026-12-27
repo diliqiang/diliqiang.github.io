@@ -5,9 +5,12 @@ description: Drying mangoes and other food with solar heat in Haiti
 category: Thermal design
 importance: 4
 goal: Give rural families and small businesses in Haiti a clean way to dry food without burning wood or charcoal.
-work: Bachelor's team project (class of 2015–2020) at the Faculté des Sciences, Université d'État d'Haïti. We designed an indirect solar dryer with forced convection, and I was responsible for the thermal design.
-status: Completed
-topics: Renewable energy
+work: Bachelor's team project (class of 2015–2020, report completed in 2022) with two classmates at the Faculté des Sciences, Université d'État d'Haïti. We designed an indirect solar dryer with forced convection, and I was responsible for the thermal design.
+status: Completed design study
+topics: Renewable energy, thermal design
+figures:
+- image: /assets/img/projects/solar-dryer-system.svg
+  caption: How the dryer works. Redrawn in English from our report; not to scale.
 ---
 
 ## Why it matters
@@ -18,28 +21,33 @@ The Bureau des Mines et de l'Énergie (BME) encouraged the faculty to look for a
 
 ## How it works
 
-1. A flat-plate solar collector heats the air.
-2. The warm air is pushed through a closed cabinet where the food lies on trays, away from dust and direct sun.
-3. The air leaving the cabinet is still warm. Its heat is recovered to warm the water used to prepare the food before drying.
-4. A backup energy supply powers the electrical parts.
+1. **Solar collector:** the sun heats outside air behind a plexiglass cover.
+2. **Drying cabinet:** blowers push the warm air over 10 trays, away from dust and direct sun. An electric heater can help when there is not enough sun.
+3. **Heat recovery:** the used air passes through a coil in a water tank, and the warm water is used to prepare the food before drying.
+4. **Solar electricity:** a panel and a battery run the blowers day and night, so the dryer works where there is no grid.
 
-## Main design values
+## Design steps and results
 
-| Part | Value |
+| Step | Result |
 | --- | --- |
-| Solar collector area | 3.6 m² |
-| Collector tilt | 30° |
-| Drying cabinet | 10 trays, 1.35 m³ |
-| Capacity | up to 30 kg of mangoes |
-| Drying time | 24 hours of drying, 8 hours a day over 3 sunny days |
-| Thermal power | 2 kW |
+| Load per cycle | 30 kg of fresh mangoes |
+| Moisture content | from 85% to 12% |
+| Water to remove | about 25 kg |
+| Drying air | 25 °C outside, heated to 50 °C |
+| Air flow needed | 0.034 kg/s, about 114 m³/h |
+| Thermal power, with 20% added for losses | about 2 kW |
+| Solar collector | 3.6 m², facing south, tilted 30° |
+| Drying time | 24 hours, 8 hours a day over 3 sunny days |
+| Warm water recovered | about 150 L a day |
+| Electrical system | four blowers (39 W in total), 190 W solar panel, 12 V 200 Ah battery |
+| Estimated cost of one unit | about US$1,000 at March 2022 prices |
 
-The dryer was sized for mangoes. The wider project also covered other plant products and fish.
+These are calculated design values, not measurements.
 
 ## What the study covered
 
-- Weather data that affects drying
-- Current drying practice in Haiti
-- Earlier research on solar dryers, and improved drying trials in rural areas
-- Design and sizing of the dryer
-- Cost of building one unit, and its environmental benefits
+- Solar radiation, and how air dries food
+- The main types of solar dryer, compared with each other
+- A field visit to workshops in Camp-Perrin, Haiti, where mangoes are dried for export
+- Design and sizing of the collector, cabinet, heat recovery and electrical system
+- Operation, maintenance, cost and environmental impact
