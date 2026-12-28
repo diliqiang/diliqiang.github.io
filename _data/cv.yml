@@ -1,9 +1,9 @@
 cv:
   name: Jean Rodolphe Diligent (狄理強)
-  label: Master's student in Electrical Engineering
+  label: M.Sc. student in Electrical Engineering, specializing in Power Electronics
   email: jeanrodolphe044@gmail.com
   location: Taoyuan, Taiwan
-  summary: Electrical engineering master's student specializing in power electronics, power converter design and intelligent control. Work experience in solar photovoltaic (PV) systems, electrical installation and project engineering. Looking for a research and development (R&D) engineer position in power electronics (power converters or power semiconductor devices) after graduating in June 2028.
+  summary: Electrical engineering master's student and former project engineer, specializing in power electronics, power converter design and closed-loop control. Designed a 90 W AC-DC flyback converter that regulates its output within ±0.3% in PLECS simulation. Brings hands-on experience from 3 engineering jobs in solar photovoltaic (PV) systems, electrical installation and HVAC commissioning. Seeking a power electronics R&D engineer position from June 2028, designing power converters or power semiconductor devices.
   social_networks:
     - network: GitHub
       username: diliqiang
@@ -18,7 +18,7 @@ cv:
         start_date: Sep 2026
         end_date: Jun 2028
         highlights:
-          - "Research focus: three-level T-type inverters (neutral-point voltage balance and ripple, leakage current reduction)"
+          - "Research T-type three-level inverters: neutral-point voltage balance and leakage current reduction"
           - "Member of the Power Electronics Conversion and Microgrid Lab. Advisor: Mohammadreza Lak"
       - institution: National Chung Hsing University
         location: Taichung, Taiwan
@@ -28,16 +28,16 @@ cv:
         end_date: Jul 2026
       - institution: Faculté des Sciences, Université d'État d'Haïti
         location: Port-au-Prince, Haiti
-        area: Electromechanics
+        area: Electromechanical Engineering
         studyType: Bachelor of Science (B.Sc.)
         start_date: 2015
         end_date: 2020
         highlights:
-          - "Final project (team): forced-convection solar dryer for food preservation, sized for 30 kg of mangoes; responsible for the thermal design"
+          - "Led the thermal design of the final project, a forced-convection solar dryer, in a team of 3"
     Awards:
       - title: MOFA Taiwan Scholarship
         awarder: Ministry of Foreign Affairs, Taiwan
-        summary: "September 2025 to June 2028"
+        summary: "Sep 2025 - Jun 2028"
     Experience:
       - company: Yuan Ze University
         position: Teaching Assistant
@@ -45,24 +45,25 @@ cv:
         start_date: Sep 2026
         end_date: Present
         highlights:
-          - "Advanced Analysis of Power Electronics: support students in converter analysis, switching techniques and power conversion systems"
-          - "Science and Technology English Writing: support about 50 students in scientific writing and research presentation; grade assignments and exams"
+          - "Support students in Advanced Analysis of Power Electronics: converter analysis, switching techniques and power conversion systems"
+          - "Guide about 50 students in scientific writing and research presentation over a 15-week course, and grade assignments and exams"
       - company: ETE Engineering & Construction SA / VINCI Construction Grands Projets
         position: Project Engineer
         location: Haiti
         start_date: Jul 2024
         end_date: Dec 2024
         highlights:
-          - "Planned and managed the installation of a central VRF air-conditioning system: scheduling, procurement and coordination"
-          - "Supervised site work for safety, building code and quality requirements"
-          - "Led testing and commissioning, trained the operations staff and wrote the operation and maintenance documents"
+          - "Managed the installation of a central VRF air-conditioning system during a 6-month assignment, covering scheduling, procurement and coordination"
+          - "Supervised site work to meet safety, building code and quality requirements"
+          - "Led testing, commissioning and final adjustments to improve energy efficiency"
+          - "Trained the operations staff and wrote the operation and maintenance manuals"
       - company: American University of the Caribbean
         position: Part-time Lecturer
         location: Haiti
         start_date: Mar 2024
         end_date: Dec 2024
         highlights:
-          - "Taught Introduction to Linear Algebra and Computer Programming (Python), and Introduction to Database Systems"
+          - "Taught 2 courses: Linear Algebra and Computer Programming (Python), and Database Systems"
           - "Supervised a student project combining Python and SQL"
       - company: Business Technology Institute
         position: Part-time Lecturer
@@ -70,41 +71,53 @@ cv:
         start_date: Oct 2023
         end_date: Apr 2024
         highlights:
-          - "Taught Introduction to Operations Research: optimization, modeling and decision methods, with logistics case studies"
+          - "Taught Operations Research: optimization, modeling and decision methods, with logistics cases"
       - company: Solengy SA
         position: Senior Solar Technician
         location: Haiti
         start_date: Jan 2023
         end_date: Aug 2023
         highlights:
-          - "Designed and installed solar PV systems sized to each client's energy needs, including site assessments"
-          - "Managed projects against quality, safety and deadline targets"
+          - "Assessed sites, then designed and installed solar PV systems sized to each client's energy needs"
+          - "Managed projects to meet quality, safety and deadline targets"
       - company: Electromechanical Company (ELMECO)
         position: Junior Engineer
         location: Haiti
         start_date: Jan 2021
         end_date: Aug 2021
         highlights:
-          - "Prepared and carried out industrial and residential electrical installations, PV systems and medium-voltage line construction to EDH standards"
+          - "Carried out industrial and residential electrical installations, solar PV systems and medium-voltage line construction to EDH standards"
           - "Assessed client energy needs, supervised site teams and wrote project reports"
     Projects:
-      - name: T-type three-level inverter
-        summary: Modeled and simulated grid-following and grid-forming inverter control in the dq frame, using PLECS.
       - name: AC-DC flyback converter
-        summary: Designed an isolated AC-DC converter with 220 V AC input, 15 V output and about 90 W. Closed-loop PI and feed-forward voltage control holds 15 V within ±0.045 V while the DC bus moves between about 299 V and 321 V (PLECS simulation).
+        date: 2026
+        highlights:
+          - "Designed an isolated 90 W AC-DC flyback converter in PLECS, with 220 V AC input and 15 V, 6 A output"
+          - "Regulated the output within ±0.3% (±0.045 V) in simulation, using closed-loop PI and feed-forward control, while the DC bus varied from 299 V to 321 V"
+      - name: T-type three-level inverter
+        date: 2026
+        highlights:
+          - "Modeled a T-type three-level inverter in PLECS with grid-following and grid-forming control (dq frame)"
+          - "Presented a study of a hybrid PWM method to reduce leakage current in photovoltaic (PV) inverters"
       - name: Robot arm control
-        summary: Applying deep reinforcement learning (Soft Actor-Critic) and behavior cloning to robot arm control, with Python, PyTorch, Gymnasium and LeRobot.
+        date: 2026
+        highlights:
+          - "Built a Soft Actor-Critic (SAC) training pipeline for a robot arm with Python, PyTorch and Gymnasium"
+          - "Extended training from simulation to a physical robot arm, and applied behavior cloning with LeRobot"
       - name: Convective solar dryer
-        summary: Responsible for the thermal design in a bachelor's team project; the dryer was sized for 30 kg of mangoes.
+        date: 2022
+        highlights:
+          - "Calculated the heat and air needed to remove 25 kg of water from 30 kg of mangoes in 24 sun hours"
+          - "Sized the airflow (114 m³/h at 50 °C) and the solar collector (3.6 m²), then rechecked the design and published 2 corrections"
     Skills:
+      - name: "Tools"
+        keywords: "PLECS, MATLAB, Simulink, KiCad, Python, PyTorch, Gymnasium, LeRobot, SQL"
       - name: "Power electronics"
-        keywords: "power converter design and analysis, AC-DC converters, flyback converters, isolated converters, multilevel inverters, T-type three-level inverters, pulse width modulation (PWM), closed-loop control, PI and PID control, grid-following and grid-forming control"
-      - name: "Software"
-        keywords: "MATLAB, Simulink, PLECS, KiCad, printed circuit board (PCB) design, Python, SQL"
-      - name: "AI and control"
-        keywords: "deep reinforcement learning, Soft Actor-Critic (SAC), behavior cloning, PyTorch, Gymnasium"
+        keywords: "power converter design, AC-DC converters, flyback converters, isolated converters, T-type three-level inverters, multilevel inverters, pulse width modulation (PWM)"
+      - name: "Control"
+        keywords: "closed-loop control, PI and PID control, grid-following and grid-forming control, deep reinforcement learning, Soft Actor-Critic (SAC), behavior cloning"
       - name: "Engineering practice"
-        keywords: "solar photovoltaic (PV) system design, electrical installation, HVAC commissioning, project management, technical documentation"
+        keywords: "printed circuit board (PCB) design, solar photovoltaic (PV) system design, electrical installation, HVAC commissioning, project management, technical documentation"
     Languages:
       - name: French
         summary: "Native"
@@ -129,7 +142,7 @@ cv:
         keywords: "High-density converters, high-frequency wireless power transfer"
 
     Certificates:
-      - name: "TOCFL Level 2, Listening and Reading (April 2026)"
+      - name: "TOCFL Level 2, Listening and Reading (Apr 2026)"
         issuer: "Ministry of Education, Taiwan. Listening: Level 2 (CEFR A2). Reading: Level 4 (CEFR B2)."
       - name: "Certificate of Study in Chinese (summer 2026)"
         issuer: "Chinese Language Center, National Chung Hsing University"

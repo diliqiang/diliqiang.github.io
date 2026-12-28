@@ -347,6 +347,13 @@ content:
         - name: summary
           label: Summary
           type: text
+        - name: date
+          label: Year
+          type: number
+        - name: highlights
+          label: Details
+          type: string
+          list: true
       - name: Awards
         label: Awards
         type: object
