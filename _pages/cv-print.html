@@ -10,41 +10,43 @@ sitemap: false
 <meta name="robots" content="noindex">
 <title>Jean Rodolphe Diligent - CV</title>
 <style>
-@page { size: A4; margin: 15mm 17mm; }
-body { font: 10.5pt/1.38 "Liberation Sans", Arial, "Noto Sans CJK TC", sans-serif; color: #1c1c1c; margin: 0 auto; max-width: 176mm; }
+/* Kept simple on purpose so that ATS software can read it: one column, no tables, icons or images. */
+@page { size: A4; margin: 13mm 16mm; }
+body { font: 10.2pt/1.36 "Liberation Sans", Arial, "Noto Sans CJK TC", sans-serif; color: #1c1c1c; margin: 0 auto; max-width: 178mm; }
 h1 { font-size: 21pt; margin: 0; color: #17365d; }
-h2 { font-size: 12pt; color: #17365d; border-bottom: 1px solid #17365d; margin: 13pt 0 5pt; padding-bottom: 2pt; break-after: avoid; }
-p { margin: 3pt 0; }
+h2 { font-size: 12pt; color: #17365d; border-bottom: 1px solid #17365d; margin: 10pt 0 4pt; padding-bottom: 2pt; break-after: avoid; }
+h3 { font-size: 10.5pt; margin: 0; }
+p { margin: 2pt 0; }
 a { color: #17365d; text-decoration: none; }
-.item { margin: 6pt 0; break-inside: avoid; }
-.top { display: flex; justify-content: space-between; gap: 12pt; }
-.top span { white-space: nowrap; }
-.contact { font-size: 9.6pt; }
-.sub { font-style: italic; }
+.item { margin: 5pt 0; break-inside: avoid; }
 ul { margin: 2pt 0 0; padding-left: 14pt; }
 </style>
 </head>
 <body>
-<h1>{{ cv.name | escape }}</h1>
-<p>{{ cv.label | escape }}, {{ cv.location | escape }}</p>
-<p class="contact"><a href="mailto:{{ cv.email }}">{{ cv.email }}</a> | <a href="{{ site.url }}">{{ site.url | remove: 'https://' }}</a>{% for n in cv.social_networks %} | {% if n.network == 'LinkedIn' %}<a href="https://www.linkedin.com/in/{{ n.username }}">linkedin.com/in/{{ n.username }}</a>{% elsif n.network == 'GitHub' %}<a href="https://github.com/{{ n.username }}">github.com/{{ n.username }}</a>{% endif %}{% endfor %}</p>
+<h1>{{ cv.name | split: ' (' | first | escape }}</h1>
+<p>{{ cv.label | escape }}</p>
+<p>{{ cv.location | escape }} | <a href="mailto:{{ cv.email }}">{{ cv.email }}</a></p>
+<p>{% for n in cv.social_networks %}{% if n.network == 'LinkedIn' %}LinkedIn: <a href="https://www.linkedin.com/in/{{ n.username }}">linkedin.com/in/{{ n.username }}</a> | {% endif %}{% endfor %}Website: <a href="{{ site.url }}">{{ site.url | remove: 'https://' }}</a></p>
 <h2>Summary</h2>
 <p>{{ cv.summary | escape }}</p>
+<h2>Skills</h2>
+{% for e in cv.sections.Skills %}<p><strong>{{ e.name | escape }}:</strong> {{ e.keywords | escape }}</p>
+{% endfor %}
 <h2>Education</h2>
-{% for e in cv.sections.Education %}<div class="item"><div class="top"><strong>{{ e.studyType | escape }}, {{ e.area | escape }}</strong><span>{{ e.start_date }} – {{ e.end_date | default: 'Present' }}</span></div><div class="top sub"><div>{{ e.institution | escape }}</div><span>{{ e.location | escape }}</span></div>{% if e.highlights %}<ul>{% for h in e.highlights %}<li>{{ h | escape }}</li>{% endfor %}</ul>{% endif %}</div>
+{% for e in cv.sections.Education %}<div class="item"><h3>{{ e.studyType | escape }}, {{ e.area | escape }}</h3><p>{{ e.institution | escape }}, {{ e.location | escape }} | {{ e.start_date }} - {{ e.end_date | default: 'Present' }}</p>{% if e.highlights %}<ul>{% for h in e.highlights %}<li>{{ h | escape }}</li>{% endfor %}</ul>{% endif %}</div>
 {% endfor %}
 <h2>Projects</h2>
-<ul>{% for e in cv.sections.Projects %}<li><strong>{{ e.name | escape }}:</strong> {{ e.summary | escape }}</li>{% endfor %}</ul>
-<h2>Skills</h2>
-<ul>{% for e in cv.sections.Skills %}<li><strong>{{ e.name | escape }}:</strong> {{ e.keywords | escape }}</li>{% endfor %}</ul>
-<h2>Experience</h2>
-{% for e in cv.sections.Experience %}<div class="item"><div class="top"><strong>{{ e.position | escape }}</strong><span>{{ e.start_date }} – {{ e.end_date | default: 'Present' }}</span></div><div class="top sub"><div>{{ e.company | escape }}</div><span>{{ e.location | escape }}</span></div>{% if e.highlights %}<ul>{% for h in e.highlights %}<li>{{ h | escape }}</li>{% endfor %}</ul>{% endif %}</div>
+{% for e in cv.sections.Projects %}<p><strong>{{ e.name | escape }}:</strong> {{ e.summary | escape }}</p>
+{% endfor %}
+<h2>Work Experience</h2>
+{% for e in cv.sections.Experience %}<div class="item"><h3>{{ e.position | escape }}</h3><p>{{ e.company | escape }}, {{ e.location | escape }} | {{ e.start_date }} - {{ e.end_date | default: 'Present' }}</p>{% if e.highlights %}<ul>{% for h in e.highlights %}<li>{{ h | escape }}</li>{% endfor %}</ul>{% endif %}</div>
 {% endfor %}
 <h2>Awards</h2>
-<ul>{% for e in cv.sections.Awards %}<li><strong>{{ e.title | escape }}</strong>, {{ e.awarder | escape }}, {{ e.summary | escape }}</li>{% endfor %}</ul>
+{% for e in cv.sections.Awards %}<p>{{ e.title | escape }}, {{ e.awarder | escape }}, {{ e.summary | escape }}</p>
+{% endfor %}
 <h2>Languages</h2>
 <p>{% for e in cv.sections.Languages %}{{ e.name | escape }} ({{ e.summary | escape }}){% unless forloop.last %}, {% endunless %}{% endfor %}</p>
-<h2>Certificates</h2>
+<h2>Certifications</h2>
 {% assign talks = 0 %}<ul>{% for e in cv.sections.Certificates %}{% if e.issuer contains 'PELS' %}{% assign talks = talks | plus: 1 %}{% else %}<li>{{ e.name | escape }}. {{ e.issuer | escape }}</li>{% endif %}{% endfor %}
 {% if talks > 0 %}<li>IEEE Power Electronics Society (PELS): {{ talks }} talk certificates on SiC and GaN devices, EV charging, solid-state transformers, grid-forming loads and wireless power transfer. Full list: <a href="{{ site.url }}/cv/#certificates">{{ site.url | remove: 'https://' }}/cv</a></li>{% endif %}</ul>
 </body>
