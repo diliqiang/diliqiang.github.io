@@ -37,3 +37,10 @@ These are the topics I follow through IEEE Power Electronics Society (PELS) talk
 - **Smart grid integration:** grid-forming loads, impact of EV charging on power grids
 - **Renewable energy:** energy conversion for a sustainable future
 - **Power converters:** high-density converters, high-frequency wireless power transfer
+
+<script>
+  // The theme uses the file name as the photo's alt text. Give it a real description.
+  document.querySelectorAll('.profile img[alt="prof_pic.jpg"]').forEach(function (img) {
+    img.alt = "Portrait of Jean Rodolphe Diligent (狄理強)";
+  });
+</script>
