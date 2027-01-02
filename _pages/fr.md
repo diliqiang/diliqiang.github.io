@@ -51,6 +51,6 @@ Pour me contacter : [jeanrodolphe044@gmail.com](mailto:jeanrodolphe044@gmail.com
 
 ## Centres d'intérêt
 
-Semi-conducteurs de puissance (SiC et GaN), véhicules électriques, centres de données, intégration aux réseaux intelligents et énergies renouvelables.
+Semi-conducteurs de puissance (SiC et GaN), convertisseurs de puissance, véhicules électriques, centres de données, intégration aux réseaux intelligents et énergies renouvelables.
 
 </div>
